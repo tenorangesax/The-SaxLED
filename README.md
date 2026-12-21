@@ -16,3 +16,5 @@ A custom 555 LED chaser that blinks 10 LEDS in a sequence, using a 4017 ic drivi
 - 555 timer
 - 4017 io expander
 - 50k ohm potentiometer
+###PRICE:
+~$40
